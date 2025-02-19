@@ -9,6 +9,6 @@
 
 # What You Can Find in this Wiki (WIP, 2/18/2025)
 * [Quickstart](https://github.com/Merovech/ColorizedConsole/wiki/Quickstart)
-* Installation instructions
+* [Installation Details](https://github.com/Merovech/ColorizedConsole/wiki/Installation)
 * Usage documentation
 * Configuration Information
