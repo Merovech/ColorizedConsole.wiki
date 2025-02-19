@@ -8,6 +8,7 @@
 ![image](https://github.com/user-attachments/assets/4f3cf605-b08e-48d1-8837-f06dd8776df2)
 
 # What You Can Find in this Wiki (WIP, 2/18/2025)
-* Quickstart
+* [Quickstart](https://github.com/Merovech/ColorizedConsole/wiki/Quickstart)
 * Installation instructions
 * Usage documentation
+* Configuration Information
